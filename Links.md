@@ -1,0 +1,15 @@
+# UI Libraries
+## Platform specific
+https://callstack.github.io/react-native-ios-kit/
+https://github.com/carbon-native/carbon-native
+https://docs.nativebase.io/
+
+## Others
+https://github.com/galio-org/galio
+https://github.com/react-native-elements/react-native-elements
+https://dfee.github.io/rbx/
+https://github.com/shoutem/ui
+https://github.com/wix/react-native-ui-lib
+https://github.com/nachos-ui/nachos-ui
+https://github.com/Trixieapp/react-virgin
+https://github.com/xotahal/react-native-material-ui
