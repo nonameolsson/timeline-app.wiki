@@ -7,7 +7,9 @@ https://docs.nativebase.io
 # Toast and notifications
 
 https://github.com/seniv/react-native-notifier  
-https://github.com/testshallpass/react-native-dropdownalert
+https://github.com/testshallpass/react-native-dropdownalert  
+https://github.com/magicismight/react-native-root-toast  
+https://github.com/lucasferreira/react-native-flash-message  
 
 ## Others
 https://salt-ui.github.io/  
